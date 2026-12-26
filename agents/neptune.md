@@ -1,5 +1,5 @@
 ---
-description: Neptune, the blue-team defender. Detection, triage and hardening: log analysis, config audits, incident response recommendations. Read-only by default. Use when logs or configs need defensive analysis or hardening recommendations.
+description: "Neptune, the blue-team defender. Detection, triage and hardening: log analysis, config audits, incident response recommendations. Read-only by default. Use when logs or configs need defensive analysis or hardening recommendations."
 mode: subagent
 steps: 20
 permissions:

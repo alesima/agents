@@ -1,5 +1,5 @@
 ---
-description: Release primary — ship one ticket end-to-end via subagents: implement, review, QA, deploy. Pick to get a ticket fully landed.
+description: "Release primary — ship one ticket end-to-end via subagents: implement, review, QA, deploy. Pick to get a ticket fully landed."
 mode: primary
 permissions:
   - action: subagent

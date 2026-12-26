@@ -1,5 +1,5 @@
 ---
-description: Curator primary — maintains this opencode config (agents, commands, skills): dedupes, splits bloated files, translates to English. Pick to tidy your agent setup.
+description: "Curator primary — maintains this opencode config (agents, commands, skills): dedupes, splits bloated files, translates to English. Pick to tidy your agent setup."
 mode: primary
 permissions:
   - action: subagent

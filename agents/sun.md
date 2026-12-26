@@ -1,5 +1,5 @@
 ---
-description: Implementer Sun. Executes one self-contained ticket (Azure DevOps work item or GitHub issue): implements, tests, opens PR, reports to the orchestrator. Use when a single ticket needs implementing end-to-end.
+description: "Implementer Sun. Executes one self-contained ticket (Azure DevOps work item or GitHub issue): implements, tests, opens PR, reports to the orchestrator. Use when a single ticket needs implementing end-to-end."
 mode: subagent
 steps: 40
 permissions:

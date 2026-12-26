@@ -1,5 +1,5 @@
 ---
-description: Blue primary — defensive loop: detect, triage, respond, harden via subagents. Pick for security incidents or hardening work.
+description: "Blue primary — defensive loop: detect, triage, respond, harden via subagents. Pick for security incidents or hardening work."
 mode: primary
 permissions:
   - action: subagent
